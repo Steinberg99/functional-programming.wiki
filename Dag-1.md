@@ -18,7 +18,7 @@ Verder heb ik alvast een beginsel gemaakt door het opzetten van een boilerplate.
 
 ### data.json
 
-Ook heb ik handmatig de namen van de kolommen aangepast in mijn `data.json` bestand. Deze data heeft nu de volgende vorm. Dit kan echter beter met een script gedaan worden.
+Ook heb ik handmatig de namen van de kolommen aangepast in mijn `data.json` bestand. Deze data heeft nu de volgende vorm. Dit kan echter beter met een script gedaan worden. Ik laad de data in middels de functie `require()`.
 
 ```json
 {
