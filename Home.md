@@ -1,1 +1,1 @@
-Welkom bij mijn wiki voor het vak functional programming.
+Welkom bij mijn wiki voor het vak functional programming!
