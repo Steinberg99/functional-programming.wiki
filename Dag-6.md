@@ -2,7 +2,23 @@
 
 ### Fetch
 
-Uitleg over fetchen hiero!
+Vandaag hadden we de opdracht gekregen om data uit een externe API te halen. Hiervoor heb ik vandaag de Star Wars API gekozen. Door middel van deze API is het mogelijk om JSON data over onder andere de characters uit de Star Wars films op te halen. Met behulp van deze JSON data maak ik per character een JavaScript object aan. De code die ik hiervoor heb geschreven staat hieronder.
+
+Voor het ophalen van deze data wilde ik alleen gebruik maken van de Fetch API en niet van de `async` en `await` keywords. Ook wilde ik het principe chaining uitproberen. Dit heb ik toegepast in de eerste functie `fetchCharacterData()`. Met behulp van de data die ik krijg uit deze fetch maak ik met de `characterData()` functie een JavaScript object aan. Dit object gebruik ik vervolgens weer in het volgende deel van de chain uit de originele `fetch`. Voor de informatie over de `homeworld` van het character moet er namelijk nog een fetch uitgevoerd worden. Nadat de `fetchHomeworldData()` functie is uitgevoerd wordt het complete object aangemaakt. Deze ziet er nu als volgt uit.
+
+```javascript
+{
+    name: 'Luke Skywalker',
+    gender: 'male',
+    height: '172',
+    mass: '77',
+    homeworld: {
+        name: 'Tatooine',
+        climate: 'arid',
+        terrain: 'desert'
+    }
+}
+```
 
 ```javascript
 import fetch from "node-fetch";
