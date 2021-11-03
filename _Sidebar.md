@@ -24,4 +24,5 @@
 ## Mijn code
 
 - [Data ophalen](https://github.com/Steinberg99/functional-programming/Data-ophalen)
+- [Data ophalen met een API](https://github.com/Steinberg99/functional-programming/Data-ophalen-API)
 - [Data opschonen](https://github.com/Steinberg99/functional-programming/Data-opschonen)
