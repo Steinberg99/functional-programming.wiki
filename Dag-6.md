@@ -20,6 +20,8 @@ Voor het ophalen van deze data wilde ik alleen gebruik maken van de Fetch API en
 }
 ```
 
+In de `getCharacters()` functie worden middels een `for` loop de eerste tien characters uit de database gehaald. De `fetchCharacterData()` functie geeft natuurlijk nog een promise terug. Deze worden vervolgens in de `promises` array opgeslagen. Met behulp van de `Promise.all()` functie resolve ik deze array van promises in een array met de objecten, namelijk de `characters` array. Deze array wordt vervolgens in de console uitgeprint. Hieronder staat de code die ik vandaag heb geschreven.
+
 ```javascript
 import fetch from "node-fetch";
 
