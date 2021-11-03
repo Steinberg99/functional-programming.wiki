@@ -58,3 +58,5 @@ Het object is na het uitvoeren van deze functie gesorteerd en ziet er als volgt 
 ### Visualisatie
 
 Ook ben ik vandaag verder gegaan met het visualiseren van de data. Naast de distributie van de kleuren heb ik de verhouding van de kleuren weergegeven. Dit doe ik met procenten die worden berekend in de `percentage()` functie.
+
+Bekijk [hier](https://github.com/Steinberg99/functional-programming/wiki/Dag-5) wat ik de volgende dag heb gedaan.

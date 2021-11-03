@@ -211,3 +211,5 @@ Vandaag heb ook de README.md geschreven voor deze repository. Hier heb ik een aa
 - Een installatie gids.
 - De technologieën die ik heb gebruik.
 - De licence die ik heb gebruik.
+
+Bekijk [hier](https://github.com/Steinberg99/functional-programming/wiki/Dag-6) wat ik de volgende dag heb gedaan.

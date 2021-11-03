@@ -68,3 +68,5 @@ ul(id="clothingColors")
 ### CSS
 
 Om mijn visualisatie er een beetje mooi uit te laten zien ben ik begonnen met het schrijven van CSS. Voor het gemak heb ik hier niet te veel aandacht aan besteed. De CSS kan dus niet volledig “correct” zijn.
+
+Bekijk [hier](https://github.com/Steinberg99/functional-programming/wiki/Dag-4) wat ik de volgende dag heb gedaan.

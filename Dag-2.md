@@ -107,3 +107,5 @@ In dit geval is `clothingColors` een array van arrays gevuld met strings. Met be
 ### Helpen van mijn support group
 
 Naast dat ik aan mijn eigen opdracht heb gewerkt heb ik vandaag ook veel assistentie verleend aan mijn support group.
+
+Bekijk [hier](https://github.com/Steinberg99/functional-programming/wiki/Dag-3) wat ik tijdens de derde dag heb gedaan.

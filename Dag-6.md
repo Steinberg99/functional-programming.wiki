@@ -84,3 +84,5 @@ async function getCharacters() {
 
 getCharacters();
 ```
+
+Bekijk [hier](https://github.com/Steinberg99/functional-programming/wiki/Dag-7) wat ik de volgende dag heb gedaan.

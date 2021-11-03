@@ -38,3 +38,5 @@ Ook heb ik handmatig de namen van de kolommen aangepast in mijn `data.json` best
   "future-car-brand": "Mercedes C63 AMG"
 }
 ```
+
+Bekijk [hier](https://github.com/Steinberg99/functional-programming/wiki/Dag-2) wat ik de volgende dag heb gedaan.
