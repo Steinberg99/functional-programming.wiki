@@ -82,3 +82,5 @@ Immutability gaat ook er ook over dat men in functional programming niet direct 
 - https://opensource.com/article/17/6/functional-javascript
 - https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
 - https://eloquentjavascript.net/05_higher_order.html
+
+Klik [hier](https://github.com/Steinberg99/functional-programming/wiki/Data-ophalen) om te lezen hoe ik tijdens de eerste week de data uit de enquete lokaal heb ingeladen.
