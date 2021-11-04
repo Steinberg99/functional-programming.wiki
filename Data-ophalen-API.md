@@ -2,14 +2,8 @@
 
 ### Star Wars API met fetch
 
-Uitleg over chainen en gebruiken van Fetch API.
-Voorbeeld van object.
-Uitleg over homeworld, dat je nog een request moest doen. Terugbrengen naar chaining.
+Kijk voor mijn implementatie van de Star Wars API naar [dag 6](https://github.com/Steinberg99/functional-programming/wiki/Dag-6) in mijn logboek.
 
 ### PokéAPI met async await
 
-Uitleg over de API en async await
-
-### Promises???
-
-Uileg over promises en hoe ik ze toepas.
+De implementatie van de PokéAPI met `async` en `await` staat op [dag 7](https://github.com/Steinberg99/functional-programming/wiki/Dag-7) van mijn logboek.

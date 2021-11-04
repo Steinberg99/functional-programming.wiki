@@ -75,6 +75,8 @@ function add10(x) {
 }
 ```
 
+Immutability gaat ook er ook over dat men in functional programming niet direct variabelen moet aanpassen. Er moet juist eerst een kopie van de data gemaakt worden om daarna deze kopie aan te passen er terug te geven.
+
 ### Bronnen
 
 - https://opensource.com/article/17/6/functional-javascript
