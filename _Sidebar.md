@@ -15,14 +15,14 @@
 
 ## Concept
 
-- [Concept](https://github.com/Steinberg99/functional-programming/Concept)
+- [Concept](https://github.com/Steinberg99/functional-programming/wiki/Concept)
 
 ## Research
 
-- [Functional programming](https://github.com/Steinberg99/functional-programming/Functional-programming)
+- [Functional programming](https://github.com/Steinberg99/functional-programming/wiki/Functional-programming)
 
 ## Mijn code
 
-- [Data ophalen](https://github.com/Steinberg99/functional-programming/Data-ophalen)
-- [Data ophalen met een API](https://github.com/Steinberg99/functional-programming/Data-ophalen-API)
-- [Data opschonen](https://github.com/Steinberg99/functional-programming/Data-opschonen)
+- [Data ophalen](https://github.com/Steinberg99/functional-programming/wiki/Data-ophalen)
+- [Data ophalen met een API](https://github.com/Steinberg99/functional-programming/wiki/Data-ophalen-API)
+- [Data opschonen](https://github.com/Steinberg99/functional-programming/wiki/Data-opschonen)
