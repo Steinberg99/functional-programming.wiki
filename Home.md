@@ -19,14 +19,14 @@ Welkom bij mijn wiki voor het vak functional programming! In deze wiki is onder 
 
 ## 📋 Mijn concept
 
-- [Concept](https://github.com/Steinberg99/functional-programming/Concept)
+- [Concept](https://github.com/Steinberg99/functional-programming/wiki/Concept)
 
 ## 👩‍🔬 Research
 
-- [Functional programming](https://github.com/Steinberg99/functional-programming/Functional-programming)
+- [Functional programming](https://github.com/Steinberg99/functional-programming/wiki/Functional-programming)
 
 ## 🧑‍💻 Mijn code
 
-- [Lokale data ophalen](https://github.com/Steinberg99/functional-programming/Data-ophalen)
-- [Data ophalen met een API](https://github.com/Steinberg99/functional-programming/Data-ophalen-API)
-- [Data opschonen](https://github.com/Steinberg99/functional-programming/Data-opschonen)
+- [Lokale data ophalen](https://github.com/Steinberg99/functional-programming/wiki/Data-ophalen)
+- [Data ophalen met een API](https://github.com/Steinberg99/functional-programming/wiki/Data-ophalen-API)
+- [Data opschonen](https://github.com/Steinberg99/functional-programming/wiki/Data-opschonen)
