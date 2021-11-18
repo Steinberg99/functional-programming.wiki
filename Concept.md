@@ -1,4 +1,4 @@
-## Mijn concept is super cool
+## Mijn concept
 
 ### Week 1
 
